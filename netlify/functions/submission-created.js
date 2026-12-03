@@ -18,6 +18,7 @@
 
 const PHONE = "+61 2 8422 5300";
 const SITE = "https://www.ccentricsearch.com";
+const PRIVACY = SITE + "/ccentric-privacy";
 
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -44,7 +45,7 @@ function buildEmail(name, enquiringAs) {
   if (isCandidate) {
     textLines.push("", `You are welcome to send your CV to enquiries@ccentricsearch.com, and you can view our current roles at ${SITE}/ccentric-opportunities.`);
   }
-  textLines.push("", "Kind regards,", "The Ccentric team", "Ccentric Executive Search | A Wavelength Group Company", SITE.replace("https://", ""));
+  textLines.push("", "Kind regards,", "The Ccentric team", "Ccentric Executive Search | A Wavelength Group Company", SITE.replace("https://", ""), "", `We will use the details you provided to respond to your enquiry. Our Privacy Policy explains how we collect, use, store and protect personal information: ${PRIVACY}`);
 
   const p = (t) => `<p style="margin:0 0 16px;font-size:15px;line-height:1.6;color:#4A5957;">${t}</p>`;
   const html = `<!doctype html><html><body style="margin:0;padding:0;background:#F4F2ED;">
@@ -58,7 +59,7 @@ ${p(`If your enquiry is urgent, please call us on <a href="tel:+61284225300" sty
 ${isCandidate ? p(`You are welcome to send your CV to <a href="mailto:enquiries@ccentricsearch.com" style="color:#00706C;">enquiries@ccentricsearch.com</a>, and you can view our <a href="${SITE}/ccentric-opportunities" style="color:#00706C;">current roles</a>.`) : ""}
 ${p("Kind regards,<br><strong style=\"color:#004F4E;\">The Ccentric team</strong>")}
 </td></tr>
-<tr><td style="border-top:3px solid #00B9B5;padding:18px 32px;font-size:12px;line-height:1.6;color:#8A9A98;">Ccentric Executive Search | <a href="${SITE}" style="color:#00706C;">ccentricsearch.com</a> | ${PHONE}<br>You are receiving this email because you submitted an enquiry on our website.</td></tr>
+<tr><td style="border-top:3px solid #00B9B5;padding:18px 32px;font-size:12px;line-height:1.6;color:#8A9A98;">Ccentric Executive Search | <a href="${SITE}" style="color:#00706C;">ccentricsearch.com</a> | ${PHONE}<br>You are receiving this email because you submitted an enquiry on our website. We will use the details you provided to respond to your enquiry. Our <a href="${PRIVACY}" style="color:#00706C;">Privacy Policy</a> explains how we collect, use, store and protect personal information.</td></tr>
 </table></td></tr></table></body></html>`;
 
   return { subject: "Thank you for contacting Ccentric", text: textLines.join("\n"), html };
