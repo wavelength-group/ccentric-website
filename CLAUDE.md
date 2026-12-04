@@ -48,6 +48,10 @@ Read this before making any change. README.md explains how the site is built.
 - Group migration business: **Wavelength Migration Services (WMS)**. Never "RMS" or "Regulatory & Migration Services".
 - Privacy contact: privacy@ccentricsearch.com (Privacy Officer, +61 2 8422 5300). Privacy policy based on Wavelength Group policy WAV 1.20.23; Ccentric data is in its own database, not Wavelength's.
 
+## LinkedIn graphics
+
+- Templates for job-ad and appointment graphics live in `design/linkedin/` (see its README). They are not published. Use them so new graphics match existing ones. Headshots default to tight framing: the head sits close to the top of the circle.
+
 ## Writing style
 
 - **Never use em dashes anywhere on the site**, including copy, titles and CMS text. Use a spaced hyphen ( - ) instead. Exception: the decorative em-dash list markers in CSS (`li::before{content:"—"}`) stay. Pasted text (job ads, policies) must be converted too.
