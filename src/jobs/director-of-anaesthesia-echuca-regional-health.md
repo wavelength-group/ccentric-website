@@ -8,7 +8,7 @@ consultant: "Kim Gillespie"
 teaser: "Combine hands-on specialist practice with the opportunity to shape a regional anaesthesia service. Interim or permanent. Reports to the Chief Medical Officer."
 metaDescription: "Director of Anaesthesia, Echuca Regional Health, Echuca VIC. Lead a regional anaesthesia service while maintaining specialist clinical practice. Interim or permanent. Apply via Ccentric."
 postedDate: 2026-11-03
-published: true
+published: false
 ---
 
 Combine hands-on specialist practice with the opportunity to shape a regional anaesthesia service.

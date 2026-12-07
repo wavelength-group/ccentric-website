@@ -4,6 +4,8 @@
 # Filled or withdrawn roles -> Current Opportunities
 /ccentric-opportunity-director-of-nursing-and-midwifery-lismore-base-hospital  /ccentric-opportunities  301
 /ccentric-opportunity-director-of-nursing-and-midwifery-lismore-base-hospital.html  /ccentric-opportunities  301
+/ccentric-opportunity-director-of-anaesthesia-echuca-regional-health  /ccentric-opportunities  301
+/ccentric-opportunity-director-of-anaesthesia-echuca-regional-health.html  /ccentric-opportunities  301
 
 # Old domain ccentric.com.au -> www.ccentricsearch.com.
 # Takes effect once ccentric.com.au is added to this Netlify site as a domain alias.
@@ -71,10 +73,10 @@ http://www.ccentric.com.au/job/director-of-clinical-services-the-shepherd-centre
 https://www.ccentric.com.au/job/director-of-clinical-services-the-shepherd-centre  https://www.ccentricsearch.com/ccentric-opportunity-director-of-clinical-services-the-shepherd-centre  301!
 
 # /job/director-of-anaesthesia-echuca-regional-health/  ->  /ccentric-opportunity-director-of-anaesthesia-echuca-regional-health   (Same job ad)
-http://ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunity-director-of-anaesthesia-echuca-regional-health  301!
-https://ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunity-director-of-anaesthesia-echuca-regional-health  301!
-http://www.ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunity-director-of-anaesthesia-echuca-regional-health  301!
-https://www.ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunity-director-of-anaesthesia-echuca-regional-health  301!
+http://ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
+https://ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
+http://www.ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
+https://www.ccentric.com.au/job/director-of-anaesthesia-echuca-regional-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
 
 # /job/*  ->  /ccentric-opportunities   (Any other old job ad)
 http://ccentric.com.au/job/*  https://www.ccentricsearch.com/ccentric-opportunities  301!
