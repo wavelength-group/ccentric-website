@@ -39,3 +39,12 @@ npm run serve      # local preview at http://localhost:8080
 - Images are inlined in the HTML, so there are no external asset files to manage.
 - "How to Apply" is generated automatically from the role's consultant - do not
   write it into the role detail.
+
+## Email signature images (permanent addresses)
+
+`src/static/email/` is published at `https://www.ccentricsearch.com/email/` and holds images used in staff email signatures:
+
+- `https://www.ccentricsearch.com/email/ccentric-signature-logo.png`
+- `https://www.ccentricsearch.com/email/linkedin-icon.png`
+
+These addresses are embedded in signatures and in emails already sent. **Do not move, rename, resize, re-compress, convert or delete these files**, and do not add redirects that catch `/email/*`. To update an image, replace the file under the same name. They are cached for a year (`src/static/_headers`), so a replacement can take time to show in some inboxes.

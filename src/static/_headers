@@ -1,0 +1,11 @@
+# Netlify headers (merged with the security headers in netlify.toml).
+#
+# /email/* holds images used in staff email signatures:
+#   /email/ccentric-signature-logo.png
+#   /email/linkedin-icon.png
+# These addresses are linked from signatures already sent and stored in
+# inboxes. Do NOT move, rename, resize, re-compress or delete them, and do
+# not add redirects that catch /email/*. To change an image, replace the
+# file under the same name.
+/email/*
+  Cache-Control: public, max-age=31536000
