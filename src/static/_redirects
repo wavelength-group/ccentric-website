@@ -6,6 +6,10 @@
 /ccentric-opportunity-director-of-nursing-and-midwifery-lismore-base-hospital.html  /ccentric-opportunities  301
 /ccentric-opportunity-director-of-anaesthesia-echuca-regional-health  /ccentric-opportunities  301
 /ccentric-opportunity-director-of-anaesthesia-echuca-regional-health.html  /ccentric-opportunities  301
+/ccentric-opportunity-chief-medical-officer-mildura-base-public-hospital  /ccentric-opportunities  301
+/ccentric-opportunity-chief-medical-officer-mildura-base-public-hospital.html  /ccentric-opportunities  301
+/ccentric-opportunity-manager-people-and-culture-central-gippsland-health  /ccentric-opportunities  301
+/ccentric-opportunity-manager-people-and-culture-central-gippsland-health.html  /ccentric-opportunities  301
 
 # Old domain ccentric.com.au -> www.ccentricsearch.com.
 # Takes effect once ccentric.com.au is added to this Netlify site as a domain alias.
@@ -49,16 +53,16 @@ http://www.ccentric.com.au/job/clinical-director-obstetrics-gynaecology-bairnsda
 https://www.ccentric.com.au/job/clinical-director-obstetrics-gynaecology-bairnsdale-regional-health-service-latrobe-regional-health  https://www.ccentricsearch.com/ccentric-opportunity-clinical-director-obstetrics-gynaecology-gippsland  301!
 
 # /job/chief-medical-officer-mildura-base-public-hospital/  ->  /ccentric-opportunity-chief-medical-officer-mildura-base-public-hospital   (Same job ad)
-http://ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunity-chief-medical-officer-mildura-base-public-hospital  301!
-https://ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunity-chief-medical-officer-mildura-base-public-hospital  301!
-http://www.ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunity-chief-medical-officer-mildura-base-public-hospital  301!
-https://www.ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunity-chief-medical-officer-mildura-base-public-hospital  301!
+http://ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunities  301!
+https://ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunities  301!
+http://www.ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunities  301!
+https://www.ccentric.com.au/job/chief-medical-officer-mildura-base-public-hospital  https://www.ccentricsearch.com/ccentric-opportunities  301!
 
 # /job/manager-people-culture-central-gippsland-health/  ->  /ccentric-opportunity-manager-people-and-culture-central-gippsland-health   (Same job ad)
-http://ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunity-manager-people-and-culture-central-gippsland-health  301!
-https://ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunity-manager-people-and-culture-central-gippsland-health  301!
-http://www.ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunity-manager-people-and-culture-central-gippsland-health  301!
-https://www.ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunity-manager-people-and-culture-central-gippsland-health  301!
+http://ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
+https://ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
+http://www.ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
+https://www.ccentric.com.au/job/manager-people-culture-central-gippsland-health  https://www.ccentricsearch.com/ccentric-opportunities  301!
 
 # /job/clinical-director-of-radiology-keystone-radiology/  ->  /ccentric-opportunity-clinical-director-of-radiology   (Same job ad)
 http://ccentric.com.au/job/clinical-director-of-radiology-keystone-radiology  https://www.ccentricsearch.com/ccentric-opportunity-clinical-director-of-radiology  301!

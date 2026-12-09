@@ -8,7 +8,7 @@ consultant: "Kim Gillespie"
 teaser: "Lead the future of regional healthcare as the most senior medical leader at North West Victoria's major health service. Reports to the CEO as a member of the Executive Leadership Team."
 metaDescription: "Chief Medical Officer, Mildura Base Public Hospital, Mildura VIC. Executive role leading medical governance, workforce strategy and clinical standards for a 172-bed regional health service. Apply via Ccentric."
 postedDate: 2026-11-10
-published: true
+published: false
 ---
 
 **Lead the future of regional healthcare.**
