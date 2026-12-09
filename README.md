@@ -48,4 +48,6 @@ npm run serve      # local preview at http://localhost:8080
 - `https://www.ccentricsearch.com/email/linkedin-icon.png` - signature LinkedIn icon
 - `https://www.ccentricsearch.com/email/signature/` - the signature builder (`email/signature/index.html`), an internal staff tool. It is not linked from the site's navigation, footer or sitemap, and is kept out of search engines by its noindex meta tag and an `X-Robots-Tag: noindex` header.
 
+**Version numbers:** the builder points to the images with a version number (`LOGO_URL` ends `?v=4`, `LI_URL` ends `?v=2`, near the top of its script) so email apps fetch the current image, not a cached copy. When an image is replaced, bump its number in the builder (e.g. `?v=5`); these two lines are the only edits ever made to the supplied builder.
+
 Files here are added exactly as supplied (no editing, minifying, resizing, compressing or converting). To update an image or the builder, replace the file under the same name. The two images are cached for a year (`src/static/_headers`), so a replacement can take time to show in some inboxes; the builder page is not cached long, so updates show straight away.
