@@ -40,11 +40,12 @@ npm run serve      # local preview at http://localhost:8080
 - "How to Apply" is generated automatically from the role's consultant - do not
   write it into the role detail.
 
-## Email signature images (permanent addresses)
+## Email folder: signature images and builder (permanent addresses)
 
-`src/static/email/` is published at `https://www.ccentricsearch.com/email/` and holds images used in staff email signatures:
+`src/static/email/` is published at `https://www.ccentricsearch.com/email/`. **Do not move, rename or delete the email folder or anything in it**, and do not add redirects that catch `/email/*`. Staff email signatures, and emails already sent, link to these addresses.
 
-- `https://www.ccentricsearch.com/email/ccentric-signature-logo.png`
-- `https://www.ccentricsearch.com/email/linkedin-icon.png`
+- `https://www.ccentricsearch.com/email/ccentric-signature-logo.png` - signature logo
+- `https://www.ccentricsearch.com/email/linkedin-icon.png` - signature LinkedIn icon
+- `https://www.ccentricsearch.com/email/signature/` - the signature builder (`email/signature/index.html`), an internal staff tool. It is not linked from the site's navigation, footer or sitemap, and is kept out of search engines by its noindex meta tag and an `X-Robots-Tag: noindex` header.
 
-These addresses are embedded in signatures and in emails already sent. **Do not move, rename, resize, re-compress, convert or delete these files**, and do not add redirects that catch `/email/*`. To update an image, replace the file under the same name. They are cached for a year (`src/static/_headers`), so a replacement can take time to show in some inboxes.
+Files here are added exactly as supplied (no editing, minifying, resizing, compressing or converting). To update an image or the builder, replace the file under the same name. The two images are cached for a year (`src/static/_headers`), so a replacement can take time to show in some inboxes; the builder page is not cached long, so updates show straight away.
