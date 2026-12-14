@@ -4,8 +4,7 @@ location: "Sydney, NSW"
 type: Permanent
 sector: Healthcare
 reference: CC-1056
-consultant: "Pam Lubrainschik"
-coConsultant: "Jason Hunt"
+consultant: "Jason Hunt"
 teaser: "Lead infectious disease and environmental health protection for the people of New South Wales. A prestigious statewide public health leadership role with the NSW Ministry of Health, reporting to the Chief Health Officer."
 metaDescription: "Executive Director, Health Protection NSW (Staff Specialist), NSW Ministry of Health, Sydney. Statewide public health leadership in infectious disease and environmental health. FAFPHM required. Apply via Ccentric."
 postedDate: 2026-11-26
