@@ -5,7 +5,7 @@ type: Permanent
 sector: Healthcare
 reference: CC-1059
 consultant: "Jason Hunt"
-coConsultant: "Gemma Schade"
+coConsultant: "John Bethell"
 teaser: "A new medical leadership role with real operational scope and a clear path to CMO. 0.7 FTE, flexible models considered. Reports to the Chief Medical Officer."
 metaDescription: "Deputy Chief Medical Officer, Echuca Regional Health, Echuca VIC. A new role combining operational and professional medical leadership, with a path to CMO. Apply via Ccentric."
 postedDate: 2026-12-17
@@ -54,4 +54,4 @@ We will consider flexible arrangements, including a full-time model combining cl
 
 ERH values a diverse leadership team. We welcome applications from Aboriginal and Torres Strait Islander people and people of all backgrounds.
 
-For a confidential conversation or the position description, please contact Jason Hunt or Gemma Schade.
+For a confidential conversation or the position description, please contact Jason Hunt or Dr John Bethell.
