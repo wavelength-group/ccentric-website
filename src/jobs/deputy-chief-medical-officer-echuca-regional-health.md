@@ -6,52 +6,51 @@ sector: Healthcare
 reference: CC-1059
 consultant: "Jason Hunt"
 coConsultant: "John Bethell"
-teaser: "A new medical leadership role with real operational scope and a clear path to CMO. 0.7 FTE, flexible models considered. Reports to the Chief Medical Officer."
-metaDescription: "Deputy Chief Medical Officer, Echuca Regional Health, Echuca VIC. A new role combining operational and professional medical leadership, with a path to CMO. Apply via Ccentric."
+teaser: "Most deputy CMO roles give you either the operational side of medical leadership or the professional side. This one gives you both. 0.65 FTE."
+metaDescription: "Deputy Chief Medical Officer, Echuca Regional Health, Echuca VIC, 0.65 FTE. A new role combining operational and professional medical leadership, with a path to CMO. Apply via Ccentric."
 postedDate: 2026-12-17
 published: true
 ---
 
-A new medical leadership role with real operational scope and a clear path to CMO.
+**Echuca Regional Health | Echuca, Victoria | 0.65 FTE**
 
-**0.7 FTE, flexible models considered. Specialist enterprise agreement, level by experience.**
+Most deputy CMO roles give you either the operational side of medical leadership or the professional side. This one gives you both.
 
-[Echuca Regional Health](https://erh.org.au/) is appointing its first Deputy Chief Medical Officer. The new role reports to the Chief Medical Officer. It was created to lead a substantial part of the medical services portfolio and to develop a future CMO.
+[Echuca Regional Health](https://erh.org.au/) (ERH) has spent three years building the case for this new role. It's looking for a medical leader who wants real breadth, real responsibility and the chance to grow into a future CMO.
 
-Metro deputy roles rarely offer this: operational and professional medical leadership together, with the backing of an experienced CMO who will involve you across the whole portfolio. The role suits:
+## The role
 
-- A specialist ready to move into medical administration.
-- A RACMA trainee in the later stages of the program.
-- An established medical administrator who wants real breadth.
+Reporting to the Chief Medical Officer / Executive Director Medical Services, you'll be the operational lead for medical services while the CMO keeps strategic oversight. You'll act as the CMO's key delegate, deputise when needed and sit at the senior medical leadership table.
 
-## The Role
+The portfolio will be shaped around your strengths and agreed with you. You can expect to be involved in:
 
-- Lead key areas of the medical services portfolio, likely to include medical workforce, professional development reviews, pharmacy, and external pathology and radiology services.
-- Represent the CMO at internal and external meetings, and act as CMO during periods of leave.
-- Prepare briefing papers and business cases, and contribute to clinical governance across the service.
-- Be the medical leadership presence at Rochester and Elmore Health Service for half a day a week (0.05 FTE of the role).
-- Take on responsibilities shaped around your strengths, with exposure to every part of the CMO portfolio.
+- **Clinical governance and safety:** credentialing and scope of practice, supporting responses to clinical incidents, sentinel events and coronial matters under CMO oversight, and medical input into NSQHS accreditation
+- **Medical operations:** working with clinical directors, clinical leads and nurse leaders on patient flow and access performance
+- **Medical workforce:** recruitment, retention, wellbeing and performance across salaried medical staff and VMOs, including conduct and professional matters
+- **Education and research:** supporting a strong learning environment for junior doctors, students and trainees, and encouraging research and clinical trials
+- **Digital health:** medical leadership for virtual care, data-driven decision making and the safe adoption of AI
+- **Regional work:** representing ERH in regional networks and forums, with opportunities for leadership roles across the Loddon Mallee
 
-## About You
+## Why now
 
-- A specialist (emergency or general medicine preferred, other specialties considered) moving into medical leadership, or a RACMA senior registrar or Fellow.
-- FRACMA, or progress through the RACMA training program, is desirable.
-- Able to work independently on governance, workforce and written briefing work from day one.
-- Decisive, organised and clear, with the confidence to challenge constructively and the judgement to work well within an executive team.
-- A genuine interest in digital health and AI, and the discipline to start with the problem rather than the tool.
-- Regional experience is welcome but not essential. Metro doctors keen to learn regional practice are encouraged to apply.
+Echuca is one of Victoria's fastest-growing regional areas, and ERH is growing with it:
 
-## Why Echuca Regional Health
+- Around 1,000 new homes are under construction, with government land granted for new community health services
+- The HDU has recently been uplifted, and a paediatric unit is in planning
+- ERH is collaborating with RMIT University and the Northern Hospital on a proposed medical school, with Echuca as a regional site (subject to AMC approval)
+- ERH is part of Connecting the Docs, a funded programme linking seven health services across Loddon Mallee
+- Two AI scribe trials are complete, and a further regional rollout of CGov is underway
 
-- **Scope and development.** Mentoring from the CMO, RACMA supervision available for the right candidate, and a genuine path towards a CMO role.
-- **Real projects.** The HDU uplift, a business case for a paediatric unit, and Connecting the Docs, a collaboration of seven health services across the Loddon Mallee backed by more than $1 million in Department of Health funding.
-- **Digital health.** Two AI scribe trials completed, active work on AI governance, and new clinical governance systems rolling out across the region.
-- **Teaching.** ERH is the regional site for the new RMIT and Northern Hospital medical school, and University of Melbourne appointments are available.
-- **Growth.** One of Victoria's fastest-growing regional communities, with major residential and community health development underway.
-- **Lifestyle.** On the Murray River, two and a half hours from Melbourne. The town offers outdoor living, a strong food scene, good schools and a friendly, social medical community.
+## About you
 
-We will consider flexible arrangements, including a full-time model combining clinical work with the Deputy role. We welcome overseas-trained candidates, noting that registration timelines may affect the start date.
+We'd love to hear from senior RACMA registrars (3rd year or post-exams), FRACMA or AFRACMA holders, and specialists with strong medical leadership experience. Regional or rural experience is a plus, but metro candidates keen to make the move are very welcome. ERH wants someone action-oriented, organised and direct who'll enjoy working with a CMO who moves quickly.
 
-ERH values a diverse leadership team. We welcome applications from Aboriginal and Torres Strait Islander people and people of all backgrounds.
+## The package and lifestyle
 
-For a confidential conversation or the position description, please contact Jason Hunt or Dr John Bethell.
+Remuneration based on experience, plus salary packaging. Echuca and Moama sit either side of the Murray, 2½ hours from Melbourne, with a great food scene, the outdoors and good schools.
+
+## Interested?
+
+Ccentric Search is managing this appointment for ERH. For a confidential conversation, call Jason Hunt on 0432 388 910 or email <jason@ccentricsearch.com>.
+
+ERH is an equal opportunity employer and welcomes applications from Aboriginal and Torres Strait Islander people, culturally, linguistically and gender diverse people, and mature-aged people. Appointment is subject to a National Police Check, Working with Children Check, NDIS Worker Screening Check and vaccination evidence.
