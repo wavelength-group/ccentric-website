@@ -24,7 +24,7 @@ Clinical education currently sits in different parts of the organisation. As par
 
 ## The Role
 
-Reporting to the Chief People Officer, you will lead clinical education for paid staff and volunteers across metropolitan and regional WA through this transformation. Your team includes the metropolitan and country clinical education managers. You will work closely with the organisation's two Medical Directorates, which set clinical standards and scope of practice. About 30% of the role is strategic leadership, and the rest is leading your team to deliver. You will take on the wider scope in stages, with a handover from the current acting Head. You will:
+Reporting to the Chief People Officer, you will lead clinical education for paid staff and volunteers across metropolitan and regional WA through this transformation. Your team includes the metropolitan and country clinical education managers. You will work closely with the organisation's two Medical Directorates, which set clinical standards and scope of practice. About 30% of the role is strategic leadership, and the rest is leading your team to deliver. You will:
 
 - Help design the future operating model and structure for clinical education, then lead your team through the change
 - Set annual clinical education and capability plans, with clear KPIs, reporting and evaluation
