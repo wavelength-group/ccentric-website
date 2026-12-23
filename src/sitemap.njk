@@ -7,7 +7,7 @@ eleventyExcludeFromCollections: true
 {%- for slug in staticPages %}
   <url><loc>https://www.ccentricsearch.com/{{ slug }}</loc></url>
 {%- endfor %}
-{%- for item in collections.all %}{% if item.url and item.url.endsWith(".html") %}
+{%- for item in collections.all %}{% if item.url and item.url.endsWith(".html") and (item.url != "/ccentric-insights.html" or collections.articles) %}
   <url><loc>https://www.ccentricsearch.com{{ item.url | replace(".html", "") }}</loc>{% if item.data.postedDate %}{% set d = item.data.postedDate %}<lastmod>{% if d.toISOString %}{{ d.toISOString().slice(0, 10) }}{% else %}{{ d }}{% endif %}</lastmod>{% endif %}</url>
 {%- endif %}{% endfor %}
 </urlset>

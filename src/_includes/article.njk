@@ -1,0 +1,36 @@
+---
+layout: page.njk
+eyebrow: Insights
+contentStylesheet: insights.css
+ctaHeading: Appointing your next leader?
+ctaText: Tell us about the role and the outcome you need, and we'll show you how we'd approach it.
+ctaLink: ccentric-contact.html
+ctaLabel: Get in Touch
+---
+{% set authorDetails = collections.consultants | consultantLookup(author) %}
+{% set sectorPages = {
+  "healthcare": { label: "Healthcare", url: "ccentric-industry-healthcare.html" },
+  "public-healthcare-providers": { label: "Healthcare", url: "ccentric-industry-healthcare.html" },
+  "private-healthcare-providers": { label: "Healthcare", url: "ccentric-industry-healthcare.html" },
+  "academia": { label: "Academia", url: "ccentric-industry-academia.html" },
+  "digital-health-life-sciences": { label: "Digital Health & Life Sciences", url: "ccentric-industry-digital-health-life-sciences.html" },
+  "aged-care": { label: "Aged Care", url: "ccentric-industry-aged-care.html" },
+  "not-for-profit": { label: "Not-for-Profit", url: "ccentric-industry-not-for-profit.html" },
+  "private-equity": { label: "Private Equity", url: "ccentric-industry-private-equity.html" }
+} %}
+<p class="insight-meta">By <a href="ccentric-team.html">{{ authorDetails.name }}</a> · <time datetime="{{ postedDate }}">{{ dateLabel }}</time></p>
+{{ content | safe }}
+{% if sources and sources.length %}
+<h2>Sources</h2>
+<ul class="insight-sources">
+{% for source in sources %}
+  <li><a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.title }}</a>{% if source.publisher %}, {{ source.publisher }}{% endif %}</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% set seen = [] %}
+<p class="insight-links">
+  <a href="ccentric-insights.html">All insights</a>
+  {% for key in sectors %}{% set sector = sectorPages[key] %}{% if sector and sector.url not in seen %}{% if seen.push(sector.url) %}{% endif %}
+  <a href="{{ sector.url }}">{{ sector.label }}</a>{% endif %}{% endfor %}
+</p>

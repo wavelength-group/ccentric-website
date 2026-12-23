@@ -1,0 +1,28 @@
+---
+layout: page.njk
+permalink: ccentric-insights.html
+title: Insights
+heading: Leadership insights
+eyebrow: Insights
+intro: What our consultants are seeing in executive appointments across healthcare, academia, digital health, life sciences, aged care, not-for-profit and private equity.
+metaDescription: Leadership and executive search insights from Ccentric's consultants, for boards and executives in healthcare, academia, digital health, life sciences and aged care.
+contentStylesheet: insights.css
+ctaHeading: Appointing your next leader?
+ctaText: Tell us about the role and the outcome you need, and we'll show you how we'd approach it.
+ctaLink: ccentric-contact.html
+ctaLabel: Get in Touch
+---
+{% if collections.articles and collections.articles.length %}
+<ul class="insight-list">
+{% for item in collections.articles | sort(true, false, "data.postedDate") %}
+  {% set itemAuthor = collections.consultants | consultantLookup(item.data.author) %}
+  <li>
+    <h2><a href="{{ item.url }}">{{ item.data.title }}</a></h2>
+    <p>{{ item.data.summary }}</p>
+    <p class="insight-meta">{{ itemAuthor.name }} · <time datetime="{{ item.data.postedDate }}">{{ item.data.dateLabel }}</time></p>
+  </li>
+{% endfor %}
+</ul>
+{% else %}
+<p class="lead">Our first articles are on their way.</p>
+{% endif %}

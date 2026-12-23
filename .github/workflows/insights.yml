@@ -1,0 +1,41 @@
+name: Collect Insights articles
+
+# Saves newly approved, changed or withdrawn articles to main. Netlify then publishes them.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: insights
+
+jobs:
+  collect:
+    if: github.repository == 'wavelength-group/ccentric-website' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect approved articles
+        run: node tools/sync-insights.mjs
+      - name: Check for changes
+        id: changes
+        run: |
+          git add src/articles
+          git diff --cached --quiet || echo "found=true" >> "$GITHUB_OUTPUT"
+      - name: Check that the site still builds
+        if: steps.changes.outputs.found
+        run: npm ci && npm run build
+      - name: Save to main
+        if: steps.changes.outputs.found
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Insights articles"
+          git pull --rebase origin main
+          git push origin HEAD:main

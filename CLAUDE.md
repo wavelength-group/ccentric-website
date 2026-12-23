@@ -28,6 +28,13 @@ Read this before making any change. README.md explains how the site is built.
 - Ask for the location and consultant if the ad does not state them. Do not guess.
 - Fix obvious typos in pasted ads and tell the user what you changed.
 
+## Insights articles (`src/articles/`)
+
+- Articles are drafted and approved in Jason's Ccentric Jobs Editor. `.github/workflows/insights.yml` collects the approved ones every hour with `tools/sync-insights.mjs`, checks them, and commits them to `main`.
+- Do not edit files in `src/articles/`: the next collection overwrites them. Ask for the change in the editor instead.
+- To stop collection, disable the "Collect Insights articles" workflow under Actions. Articles already published stay up.
+- Page layouts are `src/insights.njk` and `src/_includes/article.njk`, styled by `src/static/insights.css`.
+
 ## Brand facts (keep consistent everywhere)
 
 - Legal name: Ccentric International Pty Ltd (ABN 89 629 975 775), wholly owned by Wavelength International Pty Ltd ("part of the Wavelength Group"). In the footer, "Wavelength Group" links to https://www.wavepeople.com.

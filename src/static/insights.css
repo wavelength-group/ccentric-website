@@ -1,0 +1,19 @@
+/* Insights listing and articles. Loaded after the shared styles in page.njk. */
+.rbody .insight-meta{font-size:14px; line-height:1.5; margin-bottom:28px;}
+.rbody .insight-list{margin:0;}
+.rbody .insight-list li{padding:30px 0; margin:0; border-bottom:1px solid rgba(0,79,78,.14);}
+.rbody .insight-list li:first-child{padding-top:0;}
+.rbody .insight-list li::before{content:none;}
+.rbody .insight-list h2{font-size:clamp(20px,2.4vw,26px); line-height:1.25; margin:0 0 10px;}
+.rbody .insight-list h2 a{color:var(--pine); font-weight:800;}
+.rbody .insight-list h2 a:hover{color:var(--pine-mid); text-decoration:underline; text-underline-offset:.2em;}
+.rbody .insight-list p{margin-bottom:10px;}
+.rbody .insight-list .insight-meta{margin-bottom:0;}
+.rbody p a, .rbody .insight-sources a{text-decoration:underline; text-underline-offset:.2em;}
+.rbody ol{margin:0 0 16px; padding-left:24px;}
+.rbody ol li{padding-left:4px;}
+.rbody ol li::before{content:none;}
+.rbody blockquote{margin:28px 0; padding-left:22px; border-left:3px solid var(--teal);}
+.rbody blockquote p{font-size:19px; line-height:1.55; color:var(--pine); font-weight:500; margin:0;}
+.rbody .insight-links{display:flex; flex-wrap:wrap; gap:8px 24px; margin-top:36px; padding-top:22px; border-top:1px solid rgba(0,79,78,.14);}
+.rbody a:focus-visible{outline:2px solid var(--pine-mid); outline-offset:3px;}

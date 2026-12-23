@@ -1,0 +1,14 @@
+{%- set articleAuthor = collections.consultants | consultantLookup(author) -%}
+<meta property="article:published_time" content="{{ postedDate }}">
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: title,
+  description: metaDescription,
+  datePublished: postedDate,
+  inLanguage: "en-AU",
+  mainEntityOfPage: "https://www.ccentricsearch.com" + (page.url | replace(".html", "")),
+  image: "https://www.ccentricsearch.com/og-image.jpg",
+  author: { "@type": "Person", name: articleAuthor.name, url: "https://www.ccentricsearch.com/ccentric-team" },
+  publisher: { "@type": "Organization", name: "Ccentric", url: "https://www.ccentricsearch.com/" }
+} | dump | replace("<", "\\u003c") | safe }}</script>
